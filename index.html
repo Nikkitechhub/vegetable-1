@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBasket Global | Everything You Need, Delivered Fresh</title>
+
+    <meta name="description" content="Shop fresh fruits, vegetables, groceries, dairy, bakery, beverages and everyday essentials at FreshBasket Global.">
+    <meta name="theme-color" content="#174c35">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        Freshness delivered to your doorstep. <strong>Shop fresh today!</strong>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-main">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">🥬</span>
+                <span>FreshBasket<span class="logo-highlight"> Global</span></span>
+            </a>
+
+            <form class="search-box" id="searchForm">
+                <input type="search" id="searchInput"
+                    placeholder="Search fruits, vegetables, groceries..."
+                    aria-label="Search products">
+                <button type="submit" aria-label="Search">⌕</button>
+            </form>
+
+            <div class="header-actions">
+                <button class="header-action" id="wishlistButton">
+                    <span>♡</span>
+                    <small>Wishlist</small>
+                    <b id="wishlistCount">0</b>
+                </button>
+
+                <button class="header-action" id="cartButton">
+                    <span>🛒</span>
+                    <small>Cart</small>
+                    <b id="cartCount">0</b>
+                </button>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <div class="container nav-inner">
+                <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="#home">Home</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#offers">Special Offers</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <span class="delivery-note">Freshness at your doorstep</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">WELCOME TO FRESHBASKET GLOBAL</span>
+
+                    <h1>Everything You Need,<br>
+                        <span>Delivered Fresh.</span>
+                    </h1>
+
+                    <p>
+                        Discover fresh produce, everyday groceries and
+                        quality essentials — all in one convenient place.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn btn-primary">Shop Now →</a>
+                        <a href="#categories" class="btn btn-outline">Explore Categories</a>
+                    </div>
+
+                    <div class="hero-features">
+                        <span>✓ Quality products</span>
+                        <span>✓ Easy shopping</span>
+                        <span>✓ Everyday essentials</span>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fresh colourful vegetables and groceries">
+                    <div class="hero-image-label">
+                        <strong>Fresh choices</strong>
+                        <span>For everyday living</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits">
+            <div class="container benefits-grid">
+                <div class="benefit">
+                    <span>🥬</span>
+                    <div><strong>Fresh Selection</strong><small>Everyday essentials</small></div>
+                </div>
+                <div class="benefit">
+                    <span>🚚</span>
+                    <div><strong>Convenient Delivery</strong><small>At your doorstep</small></div>
+                </div>
+                <div class="benefit">
+                    <span>🔒</span>
+                    <div><strong>Secure Shopping</strong><small>Shop with confidence</small></div>
+                </div>
+                <div class="benefit">
+                    <span>💚</span>
+                    <div><strong>Customer First</strong><small>Here to help</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="section" id="categories">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">EXPLORE OUR STORE</span>
+                        <h2>Shop by Category</h2>
+                        <p>Find everything you need for your everyday life.</p>
+                    </div>
+                    <a href="#shop" class="text-link">Explore all products →</a>
+                </div>
+
+                <div class="category-grid" id="categoryGrid"></div>
+            </div>
+        </section>
+
+        <!-- Promotional banner -->
+        <section class="promo-section" id="offers">
+            <div class="container">
+                <div class="promo-banner">
+                    <div>
+                        <span class="eyebrow">A BETTER WAY TO SHOP</span>
+                        <h2>Your everyday essentials,<br>all in one basket.</h2>
+                        <p>Explore our collection of fresh food and household favourites.</p>
+                        <a href="#shop" class="btn btn-light">Explore the store →</a>
+                    </div>
+                    <div class="promo-emoji">🛍️</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="section products-section" id="shop">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">OUR COLLECTION</span>
+                        <h2>Popular Products</h2>
+                        <p>Discover some of our customer favourites.</p>
+                    </div>
+                </div>
+
+                <div class="shop-toolbar">
+                    <div class="filter-buttons" id="filterButtons">
+                        <button class="filter-btn active" data-category="all">All Products</button>
+                        <button class="filter-btn" data-category="vegetables">Vegetables</button>
+                        <button class="filter-btn" data-category="fruits">Fruits</button>
+                        <button class="filter-btn" data-category="dairy">Dairy</button>
+                        <button class="filter-btn" data-category="grocery">Grocery</button>
+                    </div>
+
+                    <select id="sortSelect" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </div>
+
+                <p class="result-count" id="resultCount"></p>
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="empty-state hidden" id="emptyState">
+                    <span>🔎</span>
+                    <h3>No products found</h3>
+                    <p>Try another search or category.</p>
+                    <button class="btn btn-primary" id="resetSearch">Show all products</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85"
+                        alt="Fresh produce at a grocery store">
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">ABOUT FRESHBASKET GLOBAL</span>
+                    <h2>Everyday shopping made simpler.</h2>
+                    <p>
+                        FreshBasket Global brings together fresh food,
+                        groceries and household essentials in one easy-to-use
+                        online shopping experience.
+                    </p>
+                    <p>
+                        Our goal is to make discovering and shopping for
+                        everyday products convenient, clear and enjoyable.
+                    </p>
+                    <a href="#categories" class="btn btn-primary">Discover Our Store →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <div class="container newsletter">
+                <div>
+                    <span class="eyebrow">STAY CONNECTED</span>
+                    <h2>Fresh updates in your inbox.</h2>
+                    <p>Sign up to hear about new products and store updates.</p>
+                </div>
+
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail"
+                        placeholder="Enter your email address" required>
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact-section" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">GET IN TOUCH</span>
+                    <h2>We're here to help.</h2>
+                    <p>Have a question about our store? Send us a message.</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <input type="text" placeholder="Your name" required>
+                    <input type="email" placeholder="Your email" required>
+                    <textarea placeholder="Your message" rows="4" required></textarea>
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    🥬 FreshBasket<span class="logo-highlight"> Global</span>
+                </a>
+                <p>Everything You Need, Delivered Fresh.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#shop">Shop</a>
+                <a href="#offers">Offers</a>
+            </div>
+
+            <div>
+                <h3>Customer Care</h3>
+                <a href="#contact">Contact Us</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Help & Support</a>
+            </div>
+
+            <div>
+                <h3>Shopping</h3>
+                <a href="#shop">All Products</a>
+                <a href="#categories">Departments</a>
+                <a href="#shop">Popular Products</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <span>© <span id="currentYear"></span> FreshBasket Global. All rights reserved.</span>
+                <span>Fresh choices. Everyday convenience.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+        <div class="drawer-header">
+            <h2>Your Shopping Cart</h2>
+            <button class="close-button" id="closeCart" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Subtotal</strong>
+                <strong id="cartTotal">₹0.00</strong>
+            </div>
+            <p class="cart-note">Delivery charges and taxes are calculated at checkout.</p>
+            <button class="btn btn-primary full-width" id="checkoutButton">
+                Continue to Demo Checkout
+            </button>
+        </div>
+    </aside>
+
+    <!-- Wishlist Drawer -->
+    <aside class="cart-drawer" id="wishlistDrawer" aria-label="Wishlist">
+        <div class="drawer-header">
+            <h2>Your Wishlist</h2>
+            <button class="close-button" id="closeWishlist" aria-label="Close wishlist">×</button>
+        </div>
+        <div class="cart-items" id="wishlistItems"></div>
+    </aside>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="close-button modal-close" id="closeProductModal">×</button>
+            <div id="productModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Demo Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content checkout-content">
+            <button class="close-button modal-close" id="closeCheckout">×</button>
+            <span class="eyebrow">DEMO CHECKOUT</span>
+            <h2>Delivery Information</h2>
+            <p>This demonstration does not collect payment or create a real order.</p>
+
+            <form id="checkoutForm">
+                <label for="customerName">Full name</label>
+                <input id="customerName" type="text" required>
+
+                <label for="customerEmail">Email address</label>
+                <input id="customerEmail" type="email" required>
+
+                <label for="customerPhone">Phone number</label>
+                <input id="customerPhone" type="tel" required>
+
+                <label for="customerAddress">Delivery address</label>
+                <textarea id="customerAddress" rows="3" required></textarea>
+
+                <button class="btn btn-primary full-width" type="submit">
+                    Place Demo Order
+                </button>
+            </form>
+
+            <p id="checkoutMessage" class="checkout-message"></p>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
